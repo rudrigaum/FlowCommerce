@@ -1,0 +1,25 @@
+# Built artifacts
+**/build
+/build
+.gradle
+/local.properties
+/.navigation
+/.bundle
+
+# Android Studio / IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (Chaves de assinatura que nunca devem ir pro GitHub)
+*.jks
+*.keystore
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# OS generated
+.DS_Store
+Thumbs.db
